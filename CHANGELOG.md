@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.1 — 2026-11-29
+
+### Fixed
+- HLE: DirectStorage clears out pointers on failure and checks call arguments; `XAsyncBegin` reports `E_NO_TASK_QUEUE` when there is no queue; console ID uses the documented retail value; unknown gamertag components are rejected (#13, thanks @davutsimsekk).
+- Runtime: empty `VICTORY_CONFIG` is ignored, 32-bit XMem allocations honour 2 MiB alignment, `ID3D12Device8` uses the released SDK IID, query heaps need at least one query (#14, thanks @davutsimsekk).
+- Shaders and textures: first BCPack BC7 dictionary entry keeps all 32 indices, operand-less VOP1s no longer swallow the next word, DXBC parts inside the header are rejected, console texture formats 189-191 have layouts (#15, thanks @davutsimsekk).
+
 ## v1.0.0 — 2026-11-25
 
 TheBig6 😉 reaches its opening prison scene: the yard, lit and textured, on the Series S profile with an 8 GB NVIDIA card. Start with [docs/PROLOGUE.md](docs/PROLOGUE.md).
